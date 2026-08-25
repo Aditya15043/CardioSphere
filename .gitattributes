@@ -1,0 +1,28 @@
+# Normalize line endings on checkin, auto-convert on checkout
+* text=auto
+
+# Scripts must keep specific endings to remain runnable
+*.sh    text eol=lf
+gradlew text eol=lf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Source & config files are text
+*.java  text
+*.kt    text
+*.kts   text
+*.xml   text
+*.md    text
+*.pro   text
+*.toml  text
+*.properties text
+
+# Binary assets — never touch line endings
+*.png   binary
+*.webp  binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.jar   binary
+*.keystore binary
+*.jks   binary

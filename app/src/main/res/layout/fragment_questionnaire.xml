@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll_q"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:paddingTop="30dp"
+    >
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tv_q_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Heart Health Questionnaire"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 1 Age -->
+        <TextView android:text="1. Age (years)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/q1_age"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="e.g., 45" />
+
+        <!-- 2 Sex -->
+        <TextView android:layout_marginTop="10dp" android:text="2. Sex assigned at birth" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q2_sex" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q2_male" android:text="Male" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q2_female" android:text="Female" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q2_na" android:text="Prefer not to say" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 3 Smoking -->
+        <TextView android:layout_marginTop="10dp" android:text="3. Do you currently smoke tobacco?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q3_smoke" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q3_smoke_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q3_smoke_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 4 Diabetes -->
+        <TextView android:layout_marginTop="10dp" android:text="4. Diabetes or high blood sugar?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q4_diabetes" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q4_di_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q4_di_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 5 Height -->
+        <TextView android:layout_marginTop="10dp" android:text="5. Height (cm)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/q5_height"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:hint="e.g., 170" />
+
+        <!-- 6 Weight -->
+        <TextView android:layout_marginTop="10dp" android:text="6. Weight (kg)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/q6_weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:hint="e.g., 70" />
+
+        <!-- 7 Exercise days per week -->
+        <TextView android:layout_marginTop="10dp" android:text="7. Days/week exercise ≥30 min" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Spinner
+            android:id="@+id/q7_exercise"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- 8 Fruits & veg servings -->
+        <TextView android:layout_marginTop="10dp" android:text="8. Servings of fruits and vegetables/day" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Spinner
+            android:id="@+id/q8_fruits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- 9 Family history -->
+        <TextView android:layout_marginTop="10dp" android:text="9. Family history of early heart disease?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q9_family" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q9_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q9_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q9_unsure" android:text="Unsure" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 10 Stress -->
+        <TextView android:layout_marginTop="10dp" android:text="10. How often do you experience high stress?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Spinner
+            android:id="@+id/q10_stress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- 11 Symptoms (multi-select) -->
+        <TextView android:layout_marginTop="10dp" android:text="11. Current symptoms (check all that apply)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/q11_none" android:text="None" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/q11_chest_exert" android:text="Chest pain on exertion" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/q11_chest_rest" android:text="Chest pain at rest" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/q11_breath" android:text="Shortness of breath" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/q11_palpitations" android:text="Palpitations" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/q11_dizziness" android:text="Dizziness or fainting" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <!-- 12 Hypertension -->
+        <TextView android:layout_marginTop="10dp" android:text="12. Ever diagnosed with high blood pressure?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q12_bp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q12_bp_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q12_bp_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 13 Heart attack -->
+        <TextView android:layout_marginTop="10dp" android:text="13. Ever had a heart attack?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q13_mi" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q13_mi_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q13_mi_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 14 Stroke -->
+        <TextView android:layout_marginTop="10dp" android:text="14. Ever had a stroke?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q14_stroke" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q14_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q14_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- Optional / more accurate questions header -->
+        <TextView android:textStyle="bold" android:layout_marginTop="14dp" android:text="Optional (improves prediction accuracy)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <!-- 15 Systolic BP -->
+        <TextView android:layout_marginTop="10dp" android:text="15. Systolic blood pressure (mmHg)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/q15_systolic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="e.g., 120" />
+
+        <!-- 16 BP medication -->
+        <TextView android:layout_marginTop="10dp" android:text="16. Taking blood pressure medication?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q16_bp_med" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q16_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q16_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q16_unsure" android:text="Not sure" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 17 Total cholesterol -->
+        <TextView android:layout_marginTop="10dp" android:text="17. Total cholesterol (mg/dL)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/q17_total_chol"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="e.g., 190" />
+
+        <!-- 18 HDL -->
+        <TextView android:layout_marginTop="10dp" android:text="18. HDL cholesterol (mg/dL)" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/q18_hdl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="e.g., 45" />
+
+        <!-- 19 Cholesterol meds -->
+        <TextView android:layout_marginTop="10dp" android:text="19. Taking cholesterol-lowering medication?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q19_statins" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q19_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q19_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q19_unsure" android:text="Not sure" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 20 Chronic kidney disease -->
+        <TextView android:layout_marginTop="10dp" android:text="20. Chronic kidney disease?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q20_ckd" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q20_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q20_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q20_unsure" android:text="Not sure" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- 21 Sleep apnea / snoring -->
+        <TextView android:layout_marginTop="10dp" android:text="21. Snore loudly or diagnosed with sleep apnea?" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/q21_sleep" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q21_yes" android:text="Yes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q21_no" android:text="No" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/q21_unsure" android:text="Not sure" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <!-- Submit -->
+        <Button
+            android:id="@+id/btn_submit_q"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CardioSpear</string>
+    <string name="welcome_message">Welcome to CardioSpear</string>
+    <string name="tagline">Your Heart Health Companion</string>
+</resources>
