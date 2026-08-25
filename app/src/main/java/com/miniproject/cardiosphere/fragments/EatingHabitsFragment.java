@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.fragments;
+package com.miniproject.cardiosphere.fragments;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -11,10 +11,10 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import com.miniproject.cardiospear.R;
-import com.miniproject.cardiospear.model.EatingHabitsRecord;
-import com.miniproject.cardiospear.utils.DatabaseHelper;
-import com.miniproject.cardiospear.utils.SessionManager;
+import com.miniproject.cardiosphere.R;
+import com.miniproject.cardiosphere.model.EatingHabitsRecord;
+import com.miniproject.cardiosphere.utils.DatabaseHelper;
+import com.miniproject.cardiosphere.utils.SessionManager;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;

@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.fragments;
+package com.miniproject.cardiosphere.fragments;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -11,9 +11,9 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import com.miniproject.cardiospear.MainActivity;
-import com.miniproject.cardiospear.R;
-import com.miniproject.cardiospear.utils.DatabaseHelper;
+import com.miniproject.cardiosphere.MainActivity;
+import com.miniproject.cardiosphere.R;
+import com.miniproject.cardiosphere.utils.DatabaseHelper;
 
 public class SignupFragment extends Fragment {
     private EditText etName, etEmail, etPassword, etConfirmPassword;

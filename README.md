@@ -1,8 +1,8 @@
-# CardioSpear ❤️
+# CardioSphere ❤️
 
 > Your Heart Health Companion — a native Android app for tracking heart‑health signals and getting personalized, rule‑based risk insights.
 
-CardioSpear lets users log their vitals and lifestyle, then generates a heart‑health risk analysis with actionable recommendations. All data is stored **locally on the device** in a SQLite database — nothing leaves the phone.
+CardioSphere lets users log their vitals and lifestyle, then generates a heart‑health risk analysis with actionable recommendations. All data is stored **locally on the device** in a SQLite database — nothing leaves the phone.
 
 ---
 
@@ -22,7 +22,7 @@ CardioSpear lets users log their vitals and lifestyle, then generates a heart‑
 
 ## ⚠️ Medical Disclaimer
 
-CardioSpear is a **student / educational project**. It is **not a medical device** and does **not** provide medical advice, diagnosis, or treatment. The risk analysis is a simplified heuristic and must not be used to make health decisions. Always consult a qualified healthcare professional.
+CardioSphere is a **student / educational project**. It is **not a medical device** and does **not** provide medical advice, diagnosis, or treatment. The risk analysis is a simplified heuristic and must not be used to make health decisions. Always consult a qualified healthcare professional.
 
 ---
 
@@ -42,11 +42,11 @@ CardioSpear is a **student / educational project**. It is **not a medical device
 ## 📁 Project Structure
 
 ```
-cardiospear/
+cardiosphere/
 ├── app/
 │   └── src/
 │       ├── main/
-│       │   ├── java/com/miniproject/cardiospear/
+│       │   ├── java/com/miniproject/cardiosphere/
 │       │   │   ├── MainActivity.java          # Single activity + bottom-nav host
 │       │   │   ├── fragments/                 # UI screens
 │       │   │   │   ├── LoginFragment.java
@@ -89,13 +89,13 @@ cardiospear/
 ### Clone
 
 ```bash
-git clone https://github.com/<your-username>/cardiospear.git
-cd cardiospear
+git clone https://github.com/Aditya15043/CardioSphere.git
+cd CardioSphere
 ```
 
 ### Run in Android Studio
 
-1. Open the `cardiospear` folder in Android Studio.
+1. Open the `cardiosphere` folder in Android Studio.
 2. Let Gradle sync (Android Studio generates `local.properties` with your SDK path automatically).
 3. Pick a device/emulator and click **Run** ▶.
 

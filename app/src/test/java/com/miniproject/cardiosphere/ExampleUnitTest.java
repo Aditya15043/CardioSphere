@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear;
+package com.miniproject.cardiosphere;
 
 import org.junit.Test;
 

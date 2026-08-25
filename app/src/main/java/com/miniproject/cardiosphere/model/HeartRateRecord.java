@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.model;
+package com.miniproject.cardiosphere.model;
 
 public class HeartRateRecord {
     private String email;

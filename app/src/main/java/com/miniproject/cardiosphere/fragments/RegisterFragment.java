@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.fragments;
+package com.miniproject.cardiosphere.fragments;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -7,7 +7,7 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import com.miniproject.cardiospear.R;
+import com.miniproject.cardiosphere.R;
 
 public class RegisterFragment extends Fragment {
     @Nullable

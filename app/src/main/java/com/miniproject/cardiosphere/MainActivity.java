@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear;
+package com.miniproject.cardiosphere;
 
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
@@ -6,13 +6,13 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
-import com.miniproject.cardiospear.fragments.EatingHabitsFragment;
-import com.miniproject.cardiospear.fragments.HomeFragment;
-import com.miniproject.cardiospear.fragments.LoginFragment;
-import com.miniproject.cardiospear.fragments.ProfileFragment;
-import com.miniproject.cardiospear.fragments.QuestionnaireFragment;
-import com.miniproject.cardiospear.fragments.SignupFragment;
-import com.miniproject.cardiospear.utils.SessionManager;
+import com.miniproject.cardiosphere.fragments.EatingHabitsFragment;
+import com.miniproject.cardiosphere.fragments.HomeFragment;
+import com.miniproject.cardiosphere.fragments.LoginFragment;
+import com.miniproject.cardiosphere.fragments.ProfileFragment;
+import com.miniproject.cardiosphere.fragments.QuestionnaireFragment;
+import com.miniproject.cardiosphere.fragments.SignupFragment;
+import com.miniproject.cardiosphere.utils.SessionManager;
 
 public class MainActivity extends AppCompatActivity {
     private BottomNavigationView bottomNav;

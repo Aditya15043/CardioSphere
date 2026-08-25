@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.utils;
+package com.miniproject.cardiosphere.utils;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -8,7 +8,7 @@ import android.content.SharedPreferences;
  * Adjust keys and methods as needed for your app.
  */
 public class SessionManager {
-    private static final String PREF_NAME = "cardiospear_session";
+    private static final String PREF_NAME = "cardiosphere_session";
     private static final String KEY_EMAIL = "user_email";
     private static final String KEY_IS_LOGGED_IN = "is_logged_in";
 

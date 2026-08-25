@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.miniproject.cardiospear"
+    namespace = "com.miniproject.cardiosphere"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.miniproject.cardiospear"
+        applicationId = "com.miniproject.cardiosphere"
         minSdk = 29
         targetSdk = 36
         versionCode = 1

@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear;
+package com.miniproject.cardiosphere;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.miniproject.cardiospear", appContext.getPackageName());
+        assertEquals("com.miniproject.cardiosphere", appContext.getPackageName());
     }
 }

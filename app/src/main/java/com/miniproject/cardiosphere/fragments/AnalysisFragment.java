@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.fragments;
+package com.miniproject.cardiosphere.fragments;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -11,10 +11,10 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
-import com.miniproject.cardiospear.R;
-import com.miniproject.cardiospear.model.HealthAnalysis;
-import com.miniproject.cardiospear.utils.AIHealthPredictor;
-import com.miniproject.cardiospear.utils.SessionManager;
+import com.miniproject.cardiosphere.R;
+import com.miniproject.cardiosphere.model.HealthAnalysis;
+import com.miniproject.cardiosphere.utils.AIHealthPredictor;
+import com.miniproject.cardiosphere.utils.SessionManager;
 
 public class AnalysisFragment extends Fragment {
     @Nullable

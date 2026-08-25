@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.fragments;
+package com.miniproject.cardiosphere.fragments;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -12,9 +12,9 @@ import androidx.cardview.widget.CardView;
 import androidx.fragment.app.Fragment;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
-import com.miniproject.cardiospear.MainActivity;
-import com.miniproject.cardiospear.R;
-import com.miniproject.cardiospear.utils.SessionManager;
+import com.miniproject.cardiosphere.MainActivity;
+import com.miniproject.cardiosphere.R;
+import com.miniproject.cardiosphere.utils.SessionManager;
 
 public class HomeFragment extends Fragment {
     private TextView tvWelcome;
@@ -35,7 +35,7 @@ public class HomeFragment extends Fragment {
         cvAnalysis = view.findViewById(R.id.cv_analysis);
 
 
-        tvWelcome.setText("Welcome to CardioSpear!");
+        tvWelcome.setText("Welcome to CardioSphere!");
 
         setupClickListeners();
 

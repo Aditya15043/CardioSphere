@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.utils;
+package com.miniproject.cardiosphere.utils;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -6,9 +6,9 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
-import com.miniproject.cardiospear.model.HeartRateRecord;
-import com.miniproject.cardiospear.model.EatingHabitsRecord;
-import com.miniproject.cardiospear.model.HealthAnalysis;
+import com.miniproject.cardiosphere.model.HeartRateRecord;
+import com.miniproject.cardiosphere.model.EatingHabitsRecord;
+import com.miniproject.cardiosphere.model.HealthAnalysis;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
@@ -17,7 +17,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class DatabaseHelper extends SQLiteOpenHelper {
-    private static final String DATABASE_NAME = "CardioSpear.db";
+    private static final String DATABASE_NAME = "CardioSphere.db";
     private static final int DATABASE_VERSION = 2;
     private static final String PASSWORD_HASH_PREFIX = "sha256:";
 

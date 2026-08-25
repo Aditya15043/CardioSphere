@@ -1,4 +1,4 @@
-package com.miniproject.cardiospear.model;
+package com.miniproject.cardiosphere.model;
 
 import java.io.Serializable;
 import java.util.List;

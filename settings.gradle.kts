@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "cardiospear"
+rootProject.name = "cardiosphere"
 include(":app")
  

@@ -1,10 +1,10 @@
- package com.miniproject.cardiospear.utils;
+ package com.miniproject.cardiosphere.utils;
 
 import android.content.Context;
 
-import com.miniproject.cardiospear.model.HeartRateRecord;
-import com.miniproject.cardiospear.model.HealthAnalysis;
-import com.miniproject.cardiospear.model.EatingHabitsRecord;
+import com.miniproject.cardiosphere.model.HeartRateRecord;
+import com.miniproject.cardiosphere.model.HealthAnalysis;
+import com.miniproject.cardiosphere.model.EatingHabitsRecord;
 
 import java.util.ArrayList;
 import java.util.List;
